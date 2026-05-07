@@ -1,7 +1,7 @@
 module github.com/openimsdk/open-im-server/v3/tools/openim-web
 
-go 1.19
+go 1.25.0
 
-require gopkg.in/yaml.v2 v2.4.0
+require github.com/NYTimes/gziphandler v1.1.1
 
-require github.com/NYTimes/gziphandler v1.1.1 // indirect
+require github.com/stretchr/testify v1.11.1 // indirect
